@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portail Vivao · Comptes Veolia</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <span class="brand-mark">V</span>
+      <div class="brand-text">
+        <strong>Vivao</strong>
+        <small>Portail chargées d'affaires</small>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-item active" data-view="dashboard">
+        <span class="nav-icon">◆</span> Tableau de bord
+      </button>
+      <button class="nav-item" data-view="comptes">
+        <span class="nav-icon">◆</span> Portefeuille clients
+      </button>
+      <button class="nav-item" data-view="dossiers">
+        <span class="nav-icon">◆</span> Dossiers en cours
+      </button>
+      <button class="nav-item" data-view="contacts">
+        <span class="nav-icon">◆</span> Contacts
+      </button>
+      <button class="nav-item" data-view="agenda">
+        <span class="nav-icon">◆</span> Agenda &amp; rappels
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <div class="user-chip">
+        <span class="avatar">CA</span>
+        <div>
+          <strong id="currentUserName">Chargée d'affaires</strong>
+          <small>Compte Veolia</small>
+        </div>
+      </div>
+      <button class="link-btn" id="resetDataBtn">Réinitialiser les données démo</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-title">
+        <h1 id="viewTitle">Tableau de bord</h1>
+        <p id="viewSubtitle" class="muted">Vue d'ensemble du portefeuille Veolia</p>
+      </div>
+      <div class="topbar-actions">
+        <input type="search" id="globalSearch" placeholder="Rechercher un compte, un contact, un dossier…">
+      </div>
+    </header>
+
+    <section class="view" id="view-dashboard"></section>
+    <section class="view" id="view-comptes" hidden></section>
+    <section class="view" id="view-dossiers" hidden></section>
+    <section class="view" id="view-contacts" hidden></section>
+    <section class="view" id="view-agenda" hidden></section>
+
+  </main>
+</div>
+
+<div class="modal-overlay" id="modalOverlay" hidden>
+  <div class="modal" id="modalBody"></div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
